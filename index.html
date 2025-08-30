@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-g">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Grow Tech Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🌱 Smart Grow Tech</h1>
+        
+        <h2>Monitoring</h2>
+        <div class="card-grid">
+            <div class="card">
+                <h3>Suhu Udara</h3>
+                <p><span id="suhu" class="sensor-value">--</span> &deg;C</p>
+            </div>
+            <div class="card">
+                <h3>Lembap Udara</h3>
+                <p><span id="kelembabanUdara" class="sensor-value">--</span> %</p>
+            </div>
+            <div class="card">
+                <h3>Lembap Tanah</h3>
+                <p><span id="kelembabanTanah" class="sensor-value">--</span> %</p>
+            </div>
+        </div>
+
+        <h2>Kontrol Manual</h2>
+        <div class="card-grid">
+            <div class="card control-card">
+                <h3>Relay 1</h3>
+                <label class="switch"><input type="checkbox" id="relay1"><span class="slider"></span></label>
+            </div>
+            <div class="card control-card">
+                <h3>Relay 2</h3>
+                <label class="switch"><input type="checkbox" id="relay2"><span class="slider"></span></label>
+            </div>
+            <div class="card control-card">
+                <h3>Pompa Pupuk</h3>
+                <label class="switch"><input type="checkbox" id="relayPupuk"><span class="slider"></span></label>
+            </div>
+        </div>
+        <p class="note">Kontrol Pompa Air berjalan otomatis berdasarkan kelembapan tanah di perangkat.</p>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-database.js"></script>
+    
+    <script src="script.js"></script>
+</body>
+</html>
